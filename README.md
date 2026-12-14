@@ -57,6 +57,23 @@ The payment module is implemented for demonstration purposes only. It does not p
 
 The objective of WHEELix is to understand and implement practical concepts of web application development, database connectivity, authentication, CRUD operations, booking management, and admin-side operations.
 
+## 📸 Project Screenshots
+
+### Home Page
+![WHEELix Home Page](screenshots/home%20page.png)
+
+### Available Cars
+![Available Cars](screenshots/available%20cars.png)
+
+### Booking Page
+![Booking Page](screenshots/book%20cars.png)
+
+### Payment Success
+![Payment Success](screenshots/payment%20sucess.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin%20page.png)
+
 ## 👩‍💻 Author
 
 **MCA Student | Aspiring Software Engineer**
