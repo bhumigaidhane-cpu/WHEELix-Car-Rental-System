@@ -1,0 +1,13 @@
+# Environment and private settings
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Testing file
+test.php
+db.php
