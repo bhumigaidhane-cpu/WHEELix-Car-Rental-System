@@ -1,57 +1,63 @@
-# WHEELix – Car Rental Management System
+# 🚗 WHEELix – Car Rental Management System
 
-WHEELix is a web-based Car Rental Management System developed as an MCA academic project. It allows customers to browse available cars, book vehicles, make demo payments, and track their booking status.
+A web-based car rental management application developed as an MCA academic project using PHP and MySQL.
 
-## Features
+WHEELix allows customers to explore available vehicles, make bookings, complete demo payments, and track booking details. It also provides an admin panel to manage vehicles and customer bookings.
 
-### Customer
-- User registration and login
+## ✨ Key Features
+
+### 👤 Customer Module
+- User registration and secure login
 - Browse available cars
 - Search cars by location
-- Book cars with pickup and return dates
-- Demo payment system
+- Book vehicles with pickup and return dates
+- Demo payment functionality
 - View booking history and payment status
 - Update customer profile
 
-### Admin
-- Admin login
+### 🛠️ Admin Module
+- Secure admin login
 - Admin dashboard
-- Add, edit and delete cars
+- Add, update, and delete car details
 - View customer bookings
 - Approve or reject bookings
 - Manage admin profile
 
-## Technologies Used
-- PHP
-- MySQL
-- HTML
-- CSS
-- JavaScript
-- XAMPP
-- phpMyAdmin
+## 💻 Technologies Used
 
-## Installation
+| Technology | Purpose |
+|---|---|
+| PHP | Backend development |
+| MySQL | Database management |
+| HTML5 | Webpage structure |
+| CSS3 | Styling and layout |
+| JavaScript | Client-side functionality |
+| XAMPP | Local development server |
+| phpMyAdmin | Database administration |
 
-1. Install XAMPP.
-2. Copy the project folder into `htdocs`.
-3. Start Apache and MySQL.
-4. Create a database named `car_rental`.
-5. Import `database/car_rental.sql` using phpMyAdmin.
-6. Create `db.php` using the example in `db.example.php` and enter your local database settings.
-7. Open the project at `http://localhost/carrental/`.
+## ⚙️ Installation and Setup
 
-## Database Configuration
+1. Install [XAMPP](https://www.apachefriends.org/).
+2. Clone or download this repository.
+3. Copy the project folder into the XAMPP `htdocs` directory.
+4. Start Apache and MySQL.
+5. Create a database named `car_rental`.
+6. Import `database/car_rental.sql` using phpMyAdmin.
+7. Create a `db.php` file using `db.example.php` as a reference.
+8. Update the database connection settings with your local credentials.
+9. Open the application in your browser:
 
-Update the database connection details in `db.php` according to your local MySQL configuration.
+   `http://localhost/carrental/`
 
-## Payment Information
+## 💳 Payment Information
 
-The payment functionality is a demonstration only. No real money is transferred.
+The payment module is implemented for demonstration purposes only. It does not process real payments or transfer money.
 
-## Project Purpose
+## 🎯 Project Objective
 
-This project was developed to understand web application development, database connectivity, user authentication, booking management, and admin operations.
+The objective of WHEELix is to understand and implement practical concepts of web application development, database connectivity, authentication, CRUD operations, booking management, and admin-side operations.
 
-## Author
+## 👩‍💻 Author
 
-MCA Student | Aspiring Java Software Developer
+**MCA Student | Aspiring Software Engineer**
+
