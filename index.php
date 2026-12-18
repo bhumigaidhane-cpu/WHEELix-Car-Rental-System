@@ -37,6 +37,7 @@
             <li><a href="#reviews">Reviews</a></li> 
             <li><a href="login.php">Sign In</a></li>
 <li><a href="register.php">Sign Up</a></li>
+<li><a href="admin/login.php">Admin Login</a></li>
         </ul>
 </header>
       <!-- Home -->
