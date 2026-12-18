@@ -76,5 +76,5 @@ The objective of WHEELix is to understand and implement practical concepts of we
 
 ## 👩‍💻 Author
 
-**MCA Student | Aspiring Software Engineer**
+**MCA Student | Aspiring Software Developer**
 
