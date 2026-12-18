@@ -8,7 +8,7 @@
         <title>Car Rental Website</title>
         <title>Signup Page</title>
         <!-- Link To CSS -->
-         <Link rel="stylesheet" href="sytle.css">
+         <Link rel="stylesheet" href="style.css">
          <style>
     .form-container form {
         align-items: flex-end ;
